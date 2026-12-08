@@ -2,8 +2,9 @@
 
 My personal site and blog, built with [SvelteKit](https://svelte.dev/docs/kit).
 
+[![Svelte](https://img.shields.io/badge/5-ff3e00?logo=svelte&logoColor=white)](https://svelte.dev)
 [![Deploy](https://github.com/MihaiStreames/MihaiStreames.github.io/actions/workflows/deploy.yml/badge.svg)](https://github.com/MihaiStreames/MihaiStreames.github.io/actions/workflows/deploy.yml)
-[![License](https://img.shields.io/github/license/MihaiStreames/MihaiStreames.github.io)](LICENSE)
+[![License](https://img.shields.io/github/license/MihaiStreames/MihaiStreames.github.io?label=license)](LICENSE)
 
 ## About
 
